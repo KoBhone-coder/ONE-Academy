@@ -1,0 +1,6 @@
+{
+  "name": "Our New Era Academy",
+  "description": "Native Android Moodle LMS app for Our New Era Academy featuring course dashboards, module viewers, integrated assessments, and grade summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

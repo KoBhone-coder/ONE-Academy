@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Our New Era Academy</string>
+    <string name="academy_tagline">Student Learning Portal</string>
+    <string name="logo_content_description">Our New Era Academy Crest</string>
+    <string name="sign_in_title">Welcome Back</string>
+    <string name="sign_in_subtitle">Sign in with your academy Moodle credentials</string>
+    <string name="username_label">Username</string>
+    <string name="password_label">Password</string>
+    <string name="site_url_label">Moodle Site URL</string>
+    <string name="change_site_url">Change Portal URL</string>
+    <string name="sign_in_button">Sign In</string>
+    <string name="signing_in">Signing In…</string>
+    <string name="nav_courses">Courses</string>
+    <string name="nav_grades">Grades</string>
+    <string name="nav_profile">Profile</string>
+    <string name="search_courses_hint">Search enrolled courses…</string>
+    <string name="empty_courses_title">No Courses Found</string>
+    <string name="empty_courses_subtitle">You are not enrolled in any matching courses yet.</string>
+    <string name="empty_grades_title">No Grades Yet</string>
+    <string name="empty_grades_subtitle">Course grade summaries will appear once graded by instructors.</string>
+    <string name="empty_modules_title">No Content Yet</string>
+    <string name="empty_modules_subtitle">This course does not have any published modules yet.</string>
+    <string name="retry">Retry</string>
+    <string name="logout">Sign Out</string>
+    <string name="logout_confirm_title">Sign out of Our New Era Academy?</string>
+    <string name="logout_confirm_body">Your saved session token will be cleared from this device.</string>
+    <string name="cancel">Cancel</string>
+    <string name="dark_mode_label">Dark Appearance</string>
+    <string name="dark_mode_subtitle">Switch between clean light and dark themes</string>
+    <string name="open_in_browser">Open Externally</string>
+    <string name="download_file">Download / Open</string>
+    <string name="back_cd">Navigate back</string>
+</resources>
